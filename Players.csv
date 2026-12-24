@@ -1,0 +1,232 @@
+﻿Id,TeamId,Name,DebutYear,DOB,Matches,Specialization
+1,1,MS Dhoni,2008,07 July 1981,278,Wicketkeeper Batter
+2,1,Dewald Brevis,2022,29 April 2003,16,Batter
+3,1,Devon Conway,2022,08 July 1991,29,Batter
+4,1,Rahul Tripathi,2017,02 March 1991,100,Batter
+5,1,Shaik Rasheed,2025,24 September 2004,5,Batter
+6,1,Vansh Bedi,0,23 December 2002,0,Wicketkeeper Batter
+7,1,Andre Siddarth,0,28 August 2006,0,Batter
+8,1,Ayush Mhatre,2025,16 July 2007,7,Batter
+9,1,Urvil Patel,2025,17 October 1998,3,Wicketkeeper Batter
+10,1,Rachin Ravindra,2024,18 November 1999,18,All Rounder
+11,1,Ravichandran Ashwin,2009,17 September 1986,221,All Rounder
+12,1,Vijay Shankar,2014,26 January 1991,78,All Rounder
+13,1,Sam Curran,2019,03 June 1998,64,All Rounder
+14,1,Anshul Kamboj,2024,06 December 2000,11,All Rounder
+15,1,Deepak Hooda,2015,19 April 1995,125,All Rounder
+16,1,Jamie Overton,2025,10 April 1994,3,All Rounder
+17,1,Kamlesh Nagarkoti,2020,28 December 1999,12,All Rounder
+18,1,Ramakrishna Ghosh,0,28 August 1997,0,All Rounder
+19,1,Ravindra Jadeja,2008,06 December 1988,254,All Rounder
+20,1,Shivam Dube,2019,26 June 1993,79,All Rounder
+21,1,Khaleel Ahmed,2018,05 December 1997,71,Bowler
+22,1,Noor Ahmad,2023,03 January 2005,37,Bowler
+23,1,Mukesh Choudhary,2022,06 July 1996,16,Bowler
+24,1,Nathan Ellis,2021,22 September 1994,17,Bowler
+25,1,Shreyas Gopal,2014,04 September 1993,52,Bowler
+26,1,Matheesha Pathirana,2022,18 December 2002,32,Bowler
+27,2,KL Rahul,2013,18 April 1992,145,Wicketkeeper Batter
+28,2,Karun Nair,2013,06 December 1991,84,Batter
+29,2,Faf du Plessis,2012,13 July 1984,154,Batter
+30,2,Donovan Ferreira,2024,21 July 1998,3,Wicketkeeper Batter
+31,2,Sediqullah Atal,2025,12 August 2001,1,Batter
+32,2,Abishek Porel,2023,17 October 2002,31,Wicketkeeper Batter
+33,2,Tristan Stubbs,2022,14 August 2000,32,Wicketkeeper Batter
+34,2,Axar Patel,2014,20 January 1994,162,All Rounder
+35,2,Sameer Rizvi,2024,06 December 2003,13,All Rounder
+36,2,Ashutosh Sharma,2024,15 September 1998,24,All Rounder
+37,2,Darshan Nalkande,2022,04 October 1998,6,All Rounder
+38,2,Vipraj Nigam,2025,28 July 2004,14,All Rounder
+39,2,Ajay Mandal,0,25 February 1996,0,All Rounder
+40,2,Manvanth Kumar,0,11 January 2004,0,All Rounder
+41,2,Tripurana Vijay,0,05 September 2001,0,All Rounder
+42,2,Madhav Tiwari,2025,28 September 2003,1,All Rounder
+43,2,Mitchell Starc,2014,30 January 1990,52,Bowler
+44,2,T. Natarajan,2017,27 May 1991,63,Bowler
+45,2,Mohit Sharma,2013,18 September 1998,120,Bowler
+46,2,Mukesh Kumar,2023,12 October 1993,32,Bowler
+47,2,Dushmantha Chameera,2022,11 January 1992,19,Bowler
+48,2,Kuldeep Yadav,2016,14 December 1994,98,Bowler
+49,2,Mustafizur Rahman,2016,06 September 1995,60,Bowler
+50,3,Shubman Gill,2018,08 September 1999,118,Batter
+51,3,Kumar Kushagra,2024,23 October 2004,4,Wicketkeeper Batter
+52,3,Anuj Rawat,2021,17 October 1999,24,Wicketkeeper Batter
+53,3,Sherfane Rutherford,2019,15 August 1998,23,Batter
+54,3,Kusal Mendis,2025,02 February 1995,1,Batter
+55,3,Nishant Sindhu,0,09 April 2004,0,All Rounder
+56,3,Mahipal Lomror,2018,16 November 1999,40,All Rounder
+57,3,Washington Sundar,2017,05 October 1999,66,All Rounder
+58,3,Mohd. Arshad Khan,2023,20 December 1997,19,All Rounder
+59,3,Sai Kishore,2022,06 November 1996,25,All Rounder
+60,3,Jayant Yadav,2015,22 January 1990,20,All Rounder
+61,3,Karim Janat,2025,11 August 1998,1,All Rounder
+62,3,Sai Sudharsan,2022,15 October 2001,40,All Rounder
+63,3,Dasun shanaka,2023,09 September 1991,3,All Rounder
+64,3,Shahrukh Khan,2021,27 May 1995,55,All Rounder
+65,3,Kagiso Rabada,2017,25 May 1995,84,Bowler
+66,3,Mohammed Siraj,2017,13 March 1994,108,Bowler
+67,3,Prasidh Krishna,2018,19 February 1996,66,Bowler
+68,3,Manav Suthar,2024,03 August 2002,1,Bowler
+69,3,Gerald Coetzee,2024,02 October 2000,14,Bowler
+70,3,Gurnoor Singh Brar,2023,25 May 2000,1,Bowler
+71,3,Ishant Sharma,2008,02 September 1988,117,Bowler
+72,3,Kulwant Khejroliya,2018,13 March 1992,8,Bowler
+73,3,Rahul Tewatia,2014,20 May 1993,108,Bowler
+74,3,Rashid Khan,2017,20 September 1998,136,Bowler
+75,4,Ajinkya Rahane,2008,06 June 1988,198,Batter
+76,4,Rinku Singh,2018,12 October 1997,59,Batter
+77,4,Quinton de Kock,2013,17 December 1992,115,Wicketkeeper Batter
+78,4,Rahmanullah Gurbaz,2023,28 November 2001,19,Wicketkeeper Batter
+79,4,Angkrish Raghuvanshi,2024,05 June 2005,22,Batter
+80,4,Manish Pandey,2008,10 September 1989,174,Batter
+81,4,Luvnith Sisodia,0,15 January 2000,0,Wicketkeeper Batter
+82,4,Venkatesh Iyer,2021,25 December 1994,62,All Rounder
+83,4,Anukul Roy,2019,30 November 1998,12,All Rounder
+84,4,Moeen Ali,2018,18 June 1987,73,All Rounder
+85,4,Ramandeep Singh,2022,13 April 1997,31,All Rounder
+86,4,Andre Russell,2012,29 April 1988,140,All Rounder
+87,4,Anrich Nortje,2020,16 November 1993,48,Bowler
+88,4,Vaibhav Arora,2022,14 December 1997,32,Bowler
+89,4,Mayank Markande,2018,11 November 1997,37,Bowler
+90,4,Spencer Johnson,2024,16 December 1995,9,Bowler
+91,4,Shivam Shukla,0,11 December 1995,0,Bowler
+92,4,Harshit Rana,2022,22 December 2001,34,Bowler
+93,4,Sunil Narine,2012,26 May 1988,189,Bowler
+94,4,Varun Chakaravarthy,2019,29 August 1991,84,Bowler
+95,4,Chetan Sakariya,2021,28 February 1998,20,Bowler
+96,5,Rishabh Pant,2016,04 October 1997,125,Wicketkeeper Batter
+97,5,David Miller,2012,10 June 1989,141,Batter
+98,5,Aiden Markram,2021,04 October 1994,57,Batter
+99,5,Aryan Juyal,0,11 November 2001,0,Wicketkeeper Batter
+100,5,Himmat Singh,2025,08 November 1996,3,Batter
+101,5,Matthew Breetzke,2025,03 November 1998,1,Batter
+102,5,Nicholas Pooran,2019,02 October 1995,90,Wicketkeeper Batter
+103,5,Mitchell Marsh,2010,20 October 1991,55,All Rounder
+104,5,Abdul Samad,2020,28 October 2001,63,All Rounder
+105,5,Shahbaz Ahamad,2020,11 December 1994,58,All Rounder
+106,5,Yuvraj Chaudhary,0,06 October 2001,0,All Rounder
+107,5,Rajvardhan Hangargekar,2023,10 November 2002,2,All Rounder
+108,5,Arshin Kulkarni,2024,15 February 2005,2,All Rounder
+109,5,Ayush Badoni,2022,03 December 1999,56,All Rounder
+110,5,Shardul Thakur,2015,16 October 1991,105,All Rounder
+111,5,Avesh Khan,2017,13 December 1996,76,Bowler
+112,5,Akash Deep,2022,15 December 1996,14,Bowler
+113,5,M. Siddharth,2024,03 July 1998,5,Bowler
+114,5,Digvesh Singh,2025,15 December 1999,13,Bowler
+115,5,Akash Singh,2021,26 April 2002,10,Bowler
+116,5,Shamar Joseph,2024,31 August 1999,1,Bowler
+117,5,Prince Yadav,2025,12 December 2001,6,Bowler
+118,5,William Oâ€™Rourke,2025,06 August 2001,3,Bowler
+119,5,Ravi Bishnoi,2020,05 September 2000,77,Bowler
+120,6,Rohit Sharma,2008,30 April 1987,272,Batter
+121,6,Surya Kumar Yadav,2012,14 September 1990,166,Batter
+122,6,Robin Minz,2025,13 September 2002,2,Wicketkeeper Batter
+123,6,Shrijith Krishnan,0,12 August 1996,0,Wicketkeeper Batter
+124,6,Bevon Jacobs,0,06 May 2002,0,Batter
+125,6,Jonny Bairstow,2019,26 September 1989,52,Wicketkeeper Batter
+126,6,N. Tilak Varma,2022,08 November 2002,54,Batter
+127,6,Hardik Pandya,2015,11 October 1993,152,All Rounder
+128,6,Naman Dhir,2024,31 December 1999,23,All Rounder
+129,6,Mitchell Santner,2019,05 February 1992,31,All Rounder
+130,6,Raj Angad Bawa,2022,12 November 2002,5,All Rounder
+131,6,Trent Boult,2015,22 July 1989,120,Bowler
+132,6,Karn Sharma,2009,23 October 1987,90,Bowler
+133,6,Deepak Chahar,2016,07 August 1992,95,Bowler
+134,6,Ashwani Kumar,2025,29 August 2001,7,Bowler
+135,6,Reece Topley,2023,21 February 1994,6,Bowler
+136,6,V.Satyanarayana Penmetsa,2025,10 July 1999,2,Bowler
+137,6,Arjun Tendulkar,2023,24 September 1999,5,Bowler
+138,6,Mujeeb-ur-Rahman,2018,28 March 2001,20,Bowler
+139,6,Raghu Sharma,0,11 March 1993,0,Bowler
+140,6,Charith Asalanka,0,29 June 1997,0,Bowler
+141,6,Richard Gleeson,2024,02 December 1987,3,Bowler
+142,6,Jasprit Bumrah,2013,06 December 1993,145,Bowler
+143,7,Shreyas Iyer,2015,06 December 1994,133,Batter
+144,7,Nehal Wadhera,2023,04 September 2000,36,Batter
+145,7,Vishnu Vinod,2017,02 December 1993,6,Wicketkeeper Batter
+146,7,Josh Inglis,2025,04 March 1995,11,Wicketkeeper Batter
+147,7,Harnoor Pannu,0,30 January 2003,0,Batter
+148,7,Pyla Avinash,0,07 July 2000,0,Batter
+149,7,Prabhsimran Singh,2019,10 August 2000,51,Wicketkeeper Batter
+150,7,Shashank Singh,2022,21 November 1991,41,Batter
+151,7,Marcus Stoinis,2016,16 August 1989,109,All Rounder
+152,7,Harpreet Brar,2019,16 September 1995,49,All Rounder
+153,7,Marco Jansen,2021,01 May 2000,35,All Rounder
+154,7,Azmatullah Omarzai,2024,24 March 2000,16,All Rounder
+155,7,Priyansh Arya,2025,18 September 2001,17,All Rounder
+156,7,Aaron Hardie,0,07 January 1999,0,All Rounder
+157,7,Musheer Khan,2025,27 February 2005,1,All Rounder
+158,7,Suryansh Shedge,2025,29 January 2003,5,All Rounder
+159,7,Mitch Owen,2025,16 September 2001,1,All Rounder
+160,7,Arshdeep Singh,2019,05 February 1999,82,Bowler
+161,7,Yuzvendra Chahal,2013,23 July 1990,174,Bowler
+162,7,Vyshak Vijaykumar,2023,31 January 1997,16,Bowler
+163,7,Yash Thakur,2023,28 December 1998,21,Bowler
+164,7,Kuldeep Sen,2022,22 October 1996,12,Bowler
+165,7,Xavier Bartlett,2025,17 December 1998,4,Bowler
+166,7,Pravin Dubey,2020,01 July 1993,5,Bowler
+167,7,Kyle Jamieson,2021,30 December 1994,13,Bowler
+168,8,Sanju Samson,2013,11 November 1994,177,Wicketkeeper Batter
+169,8,Shubham Dubey,2024,27 August 1994,13,Batter
+170,8,Vaibhav Suryavanshi,2025,27 March 2011,7,Batter
+171,8,Kunal Rathore,2025,09 October 2002,1,Wicketkeeper Batter
+172,8,Lhuan-dre Pretorius,2025,28 March 2006,1,Batter
+173,8,Shimron Hetmyer,2019,26 December 1996,86,Batter
+174,8,Yashasvi Jaiswal,2020,28 December 2001,67,Batter
+175,8,Dhruv Jurel,2023,21 January 2001,42,Wicketkeeper Batter
+176,8,Riyan Parag,2019,10 November 2001,84,Batter
+177,8,Yudhvir Singh Charak,2023,13 September 1997,9,All Rounder
+178,8,Jofra Archer,2018,01 April 1995,52,Bowler
+179,8,Maheesh Theekshana,2022,01 August 2000,38,Bowler
+180,8,Wanindu Hasaranga,2021,29 July 1997,37,Bowler
+181,8,Akash Madhwal,2023,25 November 1993,17,Bowler
+182,8,Kumar Kartikeya Singh,2022,26 December 1997,16,Bowler
+183,8,Tushar Deshpande,2020,15 May 1995,46,Bowler
+184,8,Fazalhaq Farooqi,2022,22 September 2000,12,Bowler
+185,8,Kwena Maphaka,2024,08 April 2006,4,Bowler
+186,8,Ashok Sharma,0,17 June 2002,0,Bowler
+187,8,Nandre Burger,2024,11 August 1995,6,Bowler
+188,9,Rajat Patidar,2021,01 June 1993,42,Batter
+189,9,Virat Kohli,2008,05 November 1988,267,Batter
+190,9,Phil Salt,2023,28 August 1996,34,Wicketkeeper Batter
+191,9,Jitesh Sharma,2022,22 October 1993,55,Wicketkeeper Batter
+192,9,Swastik Chhikara,0,15 September 2004,0,Batter
+193,9,Tim Seifert,2021,14 December 1994,3,Wicketkeeper Batter
+194,9,Mayank Agarwal,2011,18 February 1991,131,Batter
+195,9,Liam Livingstone,2019,04 August 1993,49,All Rounder
+196,9,Krunal Pandya,2016,24 March 1991,142,All Rounder
+197,9,Swapnil Singh,2016,22 January 1991,14,All Rounder
+198,9,Tim David,2021,16 March 1996,50,All Rounder
+199,9,Romario Shepherd,2022,26 November 1994,18,All Rounder
+200,9,Manoj Bhandage,2025,05 October 1998,1,All Rounder
+201,9,Blessing Muzarabani,0,02 October 1996,0,Bowler
+202,9,Josh Hazlewood,2020,08 January 1991,39,Bowler
+203,9,Rasikh Dar,2019,05 April 2000,13,Bowler
+204,9,Suyash Sharma,2023,15 May 2003,27,Bowler
+205,9,Bhuvneshwar Kumar,2011,05 February 1990,190,Bowler
+206,9,Nuwan Thushara,2024,06 August 1994,8,Bowler
+207,9,Lungisani Ngidi,2018,29 March 1996,16,Bowler
+208,9,Abhinandan Singh,0,30 March 1997,0,Bowler
+209,9,Mohit Rathee,2023,13 January 1999,1,Bowler
+210,9,Yash Dayal,2022,13 December 1997,43,Bowler
+211,10,Ishan Kishan,2016,18 July 1998,119,Wicketkeeper Batter
+212,10,Atharva Taide,2023,26 April 2000,10,Batter
+213,10,Abhinav Manohar,2022,16 September 1994,27,Batter
+214,10,Aniket Verma,2025,05 February 2002,14,Batter
+215,10,Sachin Baby,2013,18 December 1988,20,Batter
+216,10,Smaran Ravichandran,0,N/A,0,Batter
+217,10,Heinrich Klaasen,2018,30 July 1991,49,Wicketkeeper Batter
+218,10,Travis Head,2016,29 December 1993,38,Batter
+219,10,Harshal Patel,2012,23 November 1990,119,All Rounder
+220,10,Kamindu Mendis,2025,30 September 1998,5,All Rounder
+221,10,Wiaan Mulder,2025,19 February 1998,1,All Rounder
+222,10,Harsh Dubey,2025,13 July 2002,3,All Rounder
+223,10,Abhishek Sharma,2018,04 September 2000,77,All Rounder
+224,10,Nitish Kumar Reddy,2023,26 May 2003,28,All Rounder
+225,10,Pat Cummins,2014,08 May 1993,72,Bowler
+226,10,Mohammad Shami,2013,03 September 1990,119,Bowler
+227,10,Rahul Chahar,2017,04 August 1999,79,Bowler
+228,10,Simarjeet Singh,2022,17 January 1998,14,Bowler
+229,10,Zeeshan Ansari,2025,16 December 1999,10,Bowler
+230,10,Jaydev Unadkat,2010,18 October 1991,112,Bowler
+231,10,Eshan Malinga,2025,04 February 2001,7,Bowler
